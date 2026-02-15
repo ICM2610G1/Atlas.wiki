@@ -14,7 +14,7 @@ Atlas Consiste en una aplicación móvil, creada especialmente para deportistas 
 El objetivo de Atlas es convertirse en una herramienta de ayuda, seguimiento y conexión fitness, permitiendo establecer metas físicas, seguimiento de entrenamiento personal y asistido, creación de comunidades de deportistas y un apartado especialmente pensado para llevar la actividad del trote, que permitirá evaluar al atleta, a través de un informe detallado generado con métricas de hardware del dispositivo móvil
 
 ## 2. Nuestro equipo de trabajo
-Somos el equipo Titiribí, donde se realiza un trabajo conjunto para cada apartado de Atlas
+Somos el equipo Titiribí, donde se realiza un trabajo conjunto para cada apartado de Atlas. Sin embargo cada integrante tiene su responsabilidad específica dentro del proyecto
 
 | Foto     | Nombre   | Mini-Bio
 |:----------:|:----------:|----------|
