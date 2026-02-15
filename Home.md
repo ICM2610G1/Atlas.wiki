@@ -59,7 +59,7 @@ Como complemento y como estrategia para plantear los requisitos funcionales de f
     * Como entrenador quiero compartir información de interés a colegas y deportistas para realizar un tener más alcance
 
 * **El sistema debe permitir realizar un seguimiento geográfico en tiempo real**
-    * Como entrenador quiero realizar seguimiento geográfico a los deportistas para ubicarlos y asistirlos (Uso: **GPS/Geomagnético**).
+    * Como entrenador quiero realizar seguimiento geográfico a los deportistas para ubicarlos y asistirlos (Uso de GPS)
     * Como entrenador quiero visualizar las condiciones ambientales (presión y altura) mientras realizo el trote, para evaluar de manera precisa mi rendimiento (Uso de sensor Geomagnético y de presión).
 
 ### 3.2 Diagrama de clases del mundo del problema
