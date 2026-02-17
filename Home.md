@@ -18,7 +18,7 @@ Somos el equipo Titiribí, donde se realiza un trabajo conjunto para cada aparta
 
 | Foto     | Nombre   | Mini-Bio
 |:----------:|:----------:|----------|
-| <img width="100" alt="image" src=""/>| Eileen Rodriguez   | Estudiante de quinto semestre Ing. de sistemas. Encargada del diseño de Interfaces de usuario (UI/UX) |
+| <img width="100" alt="image" src="https://github.com/user-attachments/assets/9aa0bff0-9c9f-4851-b335-d01f525a6d6a"/>| Eileen Rodriguez   | Estudiante de quinto semestre Ing. de sistemas. Encargada del diseño de Interfaces de usuario (UI/UX) |
 | <img width="100" alt="image" src= />      | Juan David Garzón | Estudiante de quinto semestre Ing de sistemas.   |
 | <img width="100" alt="image" src= />      | Juan Manuel Rivera   |  Estudiante de quinto semestre Ing. de sistemas |
 | <img width="100" alt="image" src="https://github.com/user-attachments/assets/b454301e-c0c9-408c-9fd5-b45fdb9f6f95" />| Mateo Zamora   |  Estudiante de quinto semestre Ing. de sistemas. Desarrollador Backend   |
