@@ -70,7 +70,8 @@ Se diseñó el siguiente diagrama de clases correspondiente al contexto del prob
 
 Se realizaron diseños preliminares usando la herramienta **Figma** para visualizar cómo se verá Atlas una vez termine su desarrollo.
 
-[![Descargar PDF](https://img.shields.io/badge/Ver_Diseños-Atlas_UI.pdf-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://github.com/user-attachments/files/25354173/Atlas.UI.pdf)
+[![Descargar PDF](https://img.shields.io/badge/Ver_Diseños-Atlas_UI.pdf-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://github.com/user-attachments/files/25354538/Atlas.UI.pdf)
+
 
 
 
