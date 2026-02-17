@@ -70,7 +70,7 @@ Se diseñó el siguiente diagrama de clases correspondiente al contexto del prob
 
 Se realizaron diseños preliminares usando la herramienta **Figma** para visualizar cómo se verá Atlas una vez termine su desarrollo.
 
-[![Descargar PDF](https://img.shields.io/badge/Ver_Diseños-Atlas_UI.pdf-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://github.com/user-attachments/files/25354538/Atlas.UI.pdf)
+[![Descargar PDF](https://img.shields.io/badge/Ver_Diseños-Atlas_UI.pdf-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://livejaverianaedu-my.sharepoint.com/:b:/g/personal/ro-eileen_javeriana_edu_co/IQCMGjA1M-3eR5CHpF4aT45tAaWlKpOmpGJIowN0fm2ldE0?e=KdkzJe)
 
 [Enlace a figma](https://www.figma.com/design/lDogeE0yW3zRVxrU2OnE2X/Atlas?node-id=6-73&t=W8U3vN531yTPjxSG-1)
 
