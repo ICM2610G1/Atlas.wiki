@@ -68,5 +68,6 @@ Se diseñó el siguiente diagrama de clases correspondiente al contexto del prob
 
 ### 3.3 Diseño de interfaces de usuario
 Se realizaron diseños preliminares usando la herramienta Figma. Para visualizar como se verá Atlas una vez termine su desarrollo
+[Atlas UI.pdf](https://github.com/user-attachments/files/25354173/Atlas.UI.pdf)
 
 
