@@ -68,13 +68,9 @@ Se diseñó el siguiente diagrama de clases correspondiente al contexto del prob
 
 ### 3.3 Diseño de interfaces de usuario
 
-Se realizaron diseños preliminares utilizando **Figma** para definir la identidad visual de Atlas. Estos diseños sirven como hoja de ruta para el desarrollo del frontend.
+Se realizaron diseños preliminares usando la herramienta **Figma** para visualizar cómo se verá Atlas una vez termine su desarrollo.
 
-> [!TIP]
-> Puedes consultar el documento completo de especificaciones de diseño en el siguiente enlace.
+[![Descargar PDF](https://img.shields.io/badge/Ver_Diseños-Atlas_UI.pdf-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://github.com/user-attachments/files/25354173/Atlas.UI.pdf)
 
-| Vista Previa del Diseño | Documentación Técnica |
-| :--- | :--- |
-| ![Preview de Atlas UI](https://via.placeholder.com/300x180.png?text=Preview+Atlas+UI) | [📄 Descargar Atlas UI.pdf](https://github.com/user-attachments/files/25354173/Atlas.UI.pdf) |
 
 
