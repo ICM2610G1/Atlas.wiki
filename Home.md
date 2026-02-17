@@ -72,6 +72,6 @@ Se realizaron diseños preliminares usando la herramienta **Figma** para visuali
 
 [![Descargar PDF](https://img.shields.io/badge/Ver_Diseños-Atlas_UI.pdf-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://github.com/user-attachments/files/25354538/Atlas.UI.pdf)
 
-
+[Enlace a figma](https://www.figma.com/design/lDogeE0yW3zRVxrU2OnE2X/Atlas?node-id=6-73&t=W8U3vN531yTPjxSG-1)
 
 
