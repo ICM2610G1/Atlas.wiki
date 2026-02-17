@@ -20,7 +20,8 @@ Somos el equipo Titiribí, donde se realiza un trabajo conjunto para cada aparta
 |:----------:|:----------:|----------|
 | <img width="100" alt="image" src="https://github.com/user-attachments/assets/9aa0bff0-9c9f-4851-b335-d01f525a6d6a"/>| Eileen Rodriguez   | Estudiante de quinto semestre Ing. de sistemas. Encargada del diseño de Interfaces de usuario (UI/UX) |
 | <img width="100" alt="image" src="https://github.com/lJuam.png" />      | Juan David Garzón | Estudiante de quinto semestre Ing de sistemas. Orientado al desarrollo Backend  |
-| <img width="100" alt="image" src= />      | Juan Manuel Rivera   |  Estudiante de quinto semestre Ing. de sistemas |
+| <img width="100" alt="image" src="https://github.com/user-attachments/assets/c62241ef-161a-495b-8ac8-d0cb23b44fec" />
+ />      | Juan Manuel Rivera   |  Estudiante de quinto semestre Ing. de sistemas |
 | <img width="100" alt="image" src="https://github.com/user-attachments/assets/b454301e-c0c9-408c-9fd5-b45fdb9f6f95" />| Mateo Zamora   |  Estudiante de quinto semestre Ing. de sistemas. Desarrollador Backend   |
 | <img width="100" alt="image" src="https://github.com/user-attachments/assets/3a16688d-c2bd-49e4-bde2-f3abd8561e71" />  | Samuel Rey  | Estudiante de quinto semestre Ing. Sistemas. Tengo experiencia trabajando con C++, Java, JavaFX y manejo en particular bases de datos relacionales en PostgreSQL. |
 
