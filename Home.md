@@ -58,13 +58,14 @@ Se diseñó el siguiente diagrama de clases correspondiente al contexto del prob
 
 Se realizaron diseños preliminares usando la herramienta **Figma** para visualizar cómo se verá Atlas una vez termine su desarrollo.
 
-[![Descargar PDF](https://img.shields.io/badge/Ver_Diseños-Atlas_UI.pdf-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://livejaverianaedu-my.sharepoint.com/:b:/g/personal/ro-eileen_javeriana_edu_co/IQCMGjA1M-3eR5CHpF4aT45tAaWlKpOmpGJIowN0fm2ldE0?e=KdkzJe)
+[Atlas UI (1).pdf](https://github.com/user-attachments/files/26920205/Atlas.UI.1.pdf)
 
-[Enlace a figma](https://www.figma.com/design/lDogeE0yW3zRVxrU2OnE2X/Atlas?node-id=6-73&t=W8U3vN531yTPjxSG-1)
 
 ## 4. Resumen de entregables, aquí se verá la evolución de diseño así como el avance en la implementación:
 * Entrega 1:
 Aqui se encuentra la presentacion que recoge: El diagrama de clases inicial, los mockups de la aplicación y la implementación inicial de interfaces
+[ATLAS_1_.pdf](https://github.com/user-attachments/files/26920183/ATLAS_1_.pdf)
+
 
 * Entrega 2:
 Aqui se encuentra la presentacion que recoge: La mejora del diagrama de clases, la implementación de sensores, de acceso a cámara y galeria, junto al uso de mapas sensibles al cambio de ubicacion y la generacion de rutas
