@@ -51,9 +51,8 @@ Como complemento y como estrategia para plantear los requisitos funcionales de f
    
 
 ### 3.2 Diagrama de clases del mundo del problema
-Se diseñó el siguiente diagrama de clases correspondiente al contexto del problema. Su propósito principal es identificar las entidades principales y sus características, más adelante se realizarán otros diagramas orientados a la implementación
+Se diseñó el siguiente diagrama de clases correspondiente al contexto del problema. Su propósito principal es identificar las entidades principales y sus características, más adelante se realizarán otros diagramas orientados a la implementación. En su versión 2.0, se tienen en cuenta recomendaciones del docente
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/cc3670ba-a7b6-491b-9986-97f4a222bb17" />
-" />
 
 ### 3.3 Diseño de interfaces de usuario
 
