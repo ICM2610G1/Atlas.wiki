@@ -62,4 +62,8 @@ Se realizaron diseños preliminares usando la herramienta **Figma** para visuali
 
 [Enlace a figma](https://www.figma.com/design/lDogeE0yW3zRVxrU2OnE2X/Atlas?node-id=6-73&t=W8U3vN531yTPjxSG-1)
 
+## 4. Resumen de entregables, aquí se verá la evolución de diseño así como el avance en la implementación:
+* Entrega 1:
+
+* Entrega 2
 
