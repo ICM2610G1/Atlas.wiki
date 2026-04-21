@@ -31,21 +31,21 @@ Somos el equipo Titiribí, donde se realiza un trabajo conjunto para cada aparta
 Como complemento y como estrategia para plantear los requisitos funcionales de forma granular, planteamos las siguientes historias de usuario
 
 * **Como deportista quiero iniciar sesión usando mi correo para restringir el acceso a mi proceso personal.**
-* **Como entrenador quiero ingresar a mi cuenta usando mi correo para mantener seguras mis acciones profesionales.**
+* Como entrenador quiero ingresar a mi cuenta usando mi correo para mantener seguras mis acciones profesionales.
 * **Como usuario quiero autenticarme con mi huella digital para agilizar el ingreso a mi cuenta. (Uso de sensor de huella digital)**
 * **Como deportista quiero registrar mi progreso a través de fotos para llevar un seguimiento ordenado de mi evolución corporal. (Uso de la cámara)**
-* **Como deportista quiero registrar mi condición actual y establecer objetivos en un plazo de tiempo.**
-* **Como deportista quiero planificar mis sesiones de entrenamiento para orientar la actividad física a mis objetivos.**
-* **Como deportista quiero crear rutinas compuestas por sesiones de entrenamiento para organizar mi actividad física.**
-* **Como entrenador quiero sugerir ejercicios y sesiones para apoyar el proceso del deportista.**
-* **Como deportista quiero establecer peso, series y repeticiones para adaptar la actividad de fuerza según mi evolución.**
+* Como deportista quiero registrar mi condición actual y establecer objetivos en un plazo de tiempo.
+* Como deportista quiero planificar mis sesiones de entrenamiento para orientar la actividad física a mis objetivos.
+* Como deportista quiero crear rutinas compuestas por sesiones de entrenamiento para organizar mi actividad física.
+* Como entrenador quiero sugerir ejercicios y sesiones para apoyar el proceso del deportista.
+* Como deportista quiero establecer peso, series y repeticiones para adaptar la actividad de fuerza según mi evolución.
 * **Como deportista quiero registrar recorridos en un mapa en tiempo real para visualizar distancia y lugar. (Uso de GPS y sensor de luminosidad)**
-* **Como deportista quiero visualizar las calorías perdidas durante mis actividades para evaluar mi gasto energético.**
-* **Como deportista quiero iniciar sesión usando mi correo para restringir el acceso a mi proceso personal.**
+* Como deportista quiero visualizar las calorías perdidas durante mis actividades para evaluar mi gasto energético.
+* Como deportista quiero iniciar sesión usando mi correo para restringir el acceso a mi proceso personal.
 * **Como deportista quiero registrar las subidas y bajadas de mis recorridos para evaluar el esfuerzo según el desnivel del terreno. (Uso de sensor de presión)**
-* **Como deportista quiero contactar a un entrenador para obtener un análisis detallado.**
-* **Como entrenador quiero compartir información de interés a colegas y deportistas para tener más alcance.**
-* **Como entrenador quiero realizar seguimiento geográfico a los deportistas para ubicarlos y asistirlos. (Uso de GPS)**
+* Como deportista quiero contactar a un entrenador para obtener un análisis detallado.
+* Como entrenador quiero compartir información de interés a colegas y deportistas para tener más alcance.
+* Como entrenador quiero realizar seguimiento geográfico a los deportistas para ubicarlos y asistirlos. (Uso de GPS)
 * **Como entrenador quiero visualizar las condiciones ambientales mientras realizo mi actividad de movimiento, para evaluar de manera precisa mi rendimiento. (Uso de sensor de presión y de temperatura)**
 
    
