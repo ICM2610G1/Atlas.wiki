@@ -65,5 +65,5 @@ Se realizaron diseños preliminares usando la herramienta **Figma** para visuali
 ## 4. Resumen de entregables, aquí se verá la evolución de diseño así como el avance en la implementación:
 * Entrega 1:
 
-* Entrega 2
+* Entrega 2:
 
