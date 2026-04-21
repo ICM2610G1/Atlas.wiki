@@ -66,4 +66,6 @@ Se realizaron diseños preliminares usando la herramienta **Figma** para visuali
 * Entrega 1:
 
 * Entrega 2:
+[Entrega_2_Atlas.pdf](https://github.com/user-attachments/files/26919983/Entrega_2_Atlas.pdf)
+
 
