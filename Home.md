@@ -28,7 +28,7 @@ Somos el equipo Titiribí, donde se realiza un trabajo conjunto para cada aparta
 ## 3. Entregables del proyecto
 
 ### 3.1.1 Historias de usuario
-Como complemento y como estrategia para plantear los requisitos funcionales de forma granular, planteamos las siguientes historias de usuario
+Se presenta la segunda versión de las historias de usuario, resaltando las nuevas incorporadas, orientado al uso de hardware del dispositivo
 
 * **Como deportista quiero iniciar sesión usando mi correo para restringir el acceso a mi proceso personal.**
 * Como entrenador quiero ingresar a mi cuenta usando mi correo para mantener seguras mis acciones profesionales.
@@ -64,8 +64,10 @@ Se realizaron diseños preliminares usando la herramienta **Figma** para visuali
 
 ## 4. Resumen de entregables, aquí se verá la evolución de diseño así como el avance en la implementación:
 * Entrega 1:
+Aqui se encuentra la presentacion que recoge: El diagrama de clases inicial, los mockups de la aplicación y la implementación inicial de interfaces
 
 * Entrega 2:
+Aqui se encuentra la presentacion que recoge: La mejora del diagrama de clases, la implementación de sensores, de acceso a cámara y galeria, junto al uso de mapas sensibles al cambio de ubicacion y la generacion de rutas
 [Entrega_2_Atlas.pdf](https://github.com/user-attachments/files/26919983/Entrega_2_Atlas.pdf)
 
 
