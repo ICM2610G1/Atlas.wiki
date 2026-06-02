@@ -71,4 +71,6 @@ Aqui se encuentra la presentacion que recoge: El diagrama de clases inicial, los
 Aqui se encuentra la presentacion que recoge: La mejora del diagrama de clases, la implementación de sensores, de acceso a cámara y galeria, junto al uso de mapas sensibles al cambio de ubicacion y la generacion de rutas
 [Entrega_2_Atlas.pdf](https://github.com/user-attachments/files/26919983/Entrega_2_Atlas.pdf)
 
-
+* Entrega 3:
+Aqui se encuentra la presentacion final que recoje: historias de usuario, implementacion de sensores, organizacion de la base de datos en firebase, explicacion de la cloud function y diagrama de clases final.
+[Entrega 3 Atlas.pdf](https://github.com/user-attachments/files/28512462/Entrega.3.Atlas.pdf)
